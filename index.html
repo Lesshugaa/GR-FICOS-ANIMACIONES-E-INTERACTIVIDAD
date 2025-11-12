@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Actividad 19 · Gráficos, Animaciones e Interactividad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- p5.js (modo web de Processing) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🎨 Actividad 19 · p5.js</h1>
+    <p>Iniciales con formas + elipse rebotando + fondos e imágenes + clic para cambiar color/velocidad.</p>
+  </header>
+
+  <section class="panel">
+    <div class="control">
+      <label for="diametro">Diámetro (elipse):</label>
+      <input id="diametro" type="range" min="20" max="180" value="60" />
+      <span id="diametroVal">60</span> px
+    </div>
+
+    <div class="control">
+      <label for="velocidad">Velocidad:</label>
+      <input id="velocidad" type="range" min="1" max="12" value="4" />
+      <span id="velocidadVal">4</span> px/frame
+    </div>
+
+    <div class="control">
+      <label for="bgFile">Fondo (jpg/png):</label>
+      <input id="bgFile" type="file" accept="image/*" />
+    </div>
+
+    <div class="control">
+      <label for="imgFile">Imagen extra (png c/transparencia opcional):</label>
+      <input id="imgFile" type="file" accept="image/*" />
+    </div>
+
+    <div class="control">
+      <button id="btnReiniciar">Reiniciar animación</button>
+      <button id="btnToggle">Pausar/Reanudar</button>
+    </div>
+
+    <p class="hint">Tip: hacé clic sobre el lienzo para cambiar color y variar la velocidad 🔁</p>
+  </section>
+
+  <main>
+    <div id="lienzo"></div>
+  </main>
+
+  <footer>
+    <small>Actividad basada en la consigna de Processing (versión web con p5.js).</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
